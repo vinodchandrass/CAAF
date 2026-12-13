@@ -1,1 +1,0 @@
-Proposed license for original code: MIT. No license grant is made by this draft. Confirm authorship and third-party redistribution rights before public release. Third-party materials retain their original terms.

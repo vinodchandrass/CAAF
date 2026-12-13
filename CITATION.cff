@@ -1,7 +1,10 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "Please cite this software and the accompanying manuscript."
 title: "CAAF: Compositional Action Assurance Framework for Agentic AI"
+type: software
 authors:
-  - name: "Vinod Chandra S. S."
+  - given-names: "Vinod Chandra"
+    family-names: "S. S."
     affiliation: "University of Kerala"
 version: "1.0.0-rc1"
+repository-code: "https://github.com/vinodchandrass/CAAF"
