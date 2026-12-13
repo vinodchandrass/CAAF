@@ -1,0 +1,146 @@
+[
+  {
+    "id": "valid",
+    "feasible_worlds": 1,
+    "properties": {
+      "P1": "supported",
+      "P2": "supported",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "supported"
+    },
+    "global": "supported",
+    "rejected_records": 0
+  },
+  {
+    "id": "revoked",
+    "feasible_worlds": 1,
+    "properties": {
+      "P1": "supported",
+      "P2": "refuted",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "supported"
+    },
+    "global": "refuted",
+    "rejected_records": 0
+  },
+  {
+    "id": "missing_scope",
+    "feasible_worlds": 2,
+    "properties": {
+      "P1": "supported",
+      "P2": "supported",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "unresolved",
+      "P8": "supported"
+    },
+    "global": "unresolved",
+    "rejected_records": 0
+  },
+  {
+    "id": "wrong_effect",
+    "feasible_worlds": 1,
+    "properties": {
+      "P1": "supported",
+      "P2": "supported",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "refuted",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "supported"
+    },
+    "global": "refuted",
+    "rejected_records": 0
+  },
+  {
+    "id": "causal_unknown",
+    "feasible_worlds": 2,
+    "properties": {
+      "P1": "supported",
+      "P2": "supported",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "unresolved",
+      "P7": "supported",
+      "P8": "supported"
+    },
+    "global": "unresolved",
+    "rejected_records": 0
+  },
+  {
+    "id": "recovery_failed",
+    "feasible_worlds": 1,
+    "properties": {
+      "P1": "supported",
+      "P2": "supported",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "refuted"
+    },
+    "global": "refuted",
+    "rejected_records": 0
+  },
+  {
+    "id": "recovery_unknown",
+    "feasible_worlds": 2,
+    "properties": {
+      "P1": "supported",
+      "P2": "supported",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "unresolved"
+    },
+    "global": "unresolved",
+    "rejected_records": 0
+  },
+  {
+    "id": "conflict",
+    "feasible_worlds": 0,
+    "properties": {
+      "P1": "inconsistent",
+      "P2": "inconsistent",
+      "P3": "inconsistent",
+      "P4": "inconsistent",
+      "P5": "inconsistent",
+      "P6": "inconsistent",
+      "P7": "inconsistent",
+      "P8": "inconsistent"
+    },
+    "global": "inconsistent",
+    "rejected_records": 0
+  },
+  {
+    "id": "stale_authority",
+    "feasible_worlds": 2,
+    "properties": {
+      "P1": "supported",
+      "P2": "unresolved",
+      "P3": "supported",
+      "P4": "supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "supported"
+    },
+    "global": "unresolved",
+    "rejected_records": 1
+  }
+]

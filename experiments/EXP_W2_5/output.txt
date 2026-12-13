@@ -1,0 +1,11 @@
+rows 1440 scenarios 120 ratio 2.763458351313603 interval [2.69217359 2.84522601]
+method  flat_counter  flat_indexed  graph_counter  graph_incremental
+share                                                               
+1          6349115.0    14988323.0      4972142.0          7196500.0
+4         18752365.0    50155303.0      8160709.0         13406554.0
+16        68863148.0   192132309.0     20869698.0         36704659.0
+method   flat_counter  flat_indexed  graph_counter  graph_incremental
+mode                                                                 
+hotspot    44565141.0    97909190.0     15730306.0         25689432.0
+uniform    49399487.0   159366745.0     18272243.0         31618281.0
+wins 115

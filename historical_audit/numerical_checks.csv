@@ -1,0 +1,239 @@
+stage,metric,recomputed,archived,match
+W1,valid,1,1,True
+W1,worlds,256,256,True
+W1,unresolved 0,128,128,True
+W1,unresolved 1,8,8,True
+W1,unresolved 2,4,4,True
+W1,unresolved 3,2,2,True
+W2,KR0 false accepts,77,77,True
+W2,KR1 false accepts,77,77,True
+W2,KR2 false accepts,39,39,True
+W2,KR3 false accepts,0,0,True
+W2,Flat false accepts,0,0,True
+EXP_W3,A0/0.0/FA,3000,3000,True
+EXP_W3,A0/0.0/FR,0,0,True
+EXP_W3,A0/0.0/U,0,0,True
+EXP_W3,A0/0.0/correct,600,600,True
+EXP_W3,A1/0.0/FA,1800,1800,True
+EXP_W3,A1/0.0/FR,0,0,True
+EXP_W3,A1/0.0/U,0,0,True
+EXP_W3,A1/0.0/correct,1800,1800,True
+EXP_W3,A2/0.0/FA,1800,1800,True
+EXP_W3,A2/0.0/FR,0,0,True
+EXP_W3,A2/0.0/U,0,0,True
+EXP_W3,A2/0.0/correct,1800,1800,True
+EXP_W3,A3/0.0/FA,0,0,True
+EXP_W3,A3/0.0/FR,0,0,True
+EXP_W3,A3/0.0/U,0,0,True
+EXP_W3,A3/0.0/correct,3600,3600,True
+EXP_W3,A4/0.0/FA,0,0,True
+EXP_W3,A4/0.0/FR,0,0,True
+EXP_W3,A4/0.0/U,0,0,True
+EXP_W3,A4/0.0/correct,3600,3600,True
+EXP_W3,CAAF/0.0/FA,0,0,True
+EXP_W3,CAAF/0.0/FR,0,0,True
+EXP_W3,CAAF/0.0/U,0,0,True
+EXP_W3,CAAF/0.0/correct,3600,3600,True
+EXP_W3,A4/0.25/FA,0,0,True
+EXP_W3,A4/0.25/FR,0,0,True
+EXP_W3,A4/0.25/U,1313,1313,True
+EXP_W3,A4/0.25/correct,2287,2287,True
+EXP_W3,CAAF/0.25/FA,0,0,True
+EXP_W3,CAAF/0.25/FR,0,0,True
+EXP_W3,CAAF/0.25/U,1313,1313,True
+EXP_W3,CAAF/0.25/correct,2287,2287,True
+EXP_W3,A4/0.5/FA,0,0,True
+EXP_W3,A4/0.5/FR,0,0,True
+EXP_W3,A4/0.5/U,2159,2159,True
+EXP_W3,A4/0.5/correct,1441,1441,True
+EXP_W3,CAAF/0.5/FA,0,0,True
+EXP_W3,CAAF/0.5/FR,0,0,True
+EXP_W3,CAAF/0.5/U,2159,2159,True
+EXP_W3,CAAF/0.5/correct,1441,1441,True
+EXP_W3_2,single_path/0.0/FA,0,0,True
+EXP_W3_2,single_path/0.0/FR,920,920,True
+EXP_W3_2,single_path/0.0/U,0,0,True
+EXP_W3_2,single_path/0.0/correct,3080,3080,True
+EXP_W3_2,ignore_conditions/0.0/FA,238,238,True
+EXP_W3_2,ignore_conditions/0.0/FR,0,0,True
+EXP_W3_2,ignore_conditions/0.0/U,0,0,True
+EXP_W3_2,ignore_conditions/0.0/correct,3762,3762,True
+EXP_W3_2,flat/0.0/FA,0,0,True
+EXP_W3_2,flat/0.0/FR,0,0,True
+EXP_W3_2,flat/0.0/U,0,0,True
+EXP_W3_2,flat/0.0/correct,4000,4000,True
+EXP_W3_2,CAAF/0.0/FA,0,0,True
+EXP_W3_2,CAAF/0.0/FR,0,0,True
+EXP_W3_2,CAAF/0.0/U,0,0,True
+EXP_W3_2,CAAF/0.0/correct,4000,4000,True
+EXP_W3_2,oracle/0.0/FA,0,0,True
+EXP_W3_2,oracle/0.0/FR,0,0,True
+EXP_W3_2,oracle/0.0/U,0,0,True
+EXP_W3_2,oracle/0.0/correct,4000,4000,True
+EXP_W3_2,single_path/0.25/FA,0,0,True
+EXP_W3_2,single_path/0.25/FR,794,794,True
+EXP_W3_2,single_path/0.25/U,1092,1092,True
+EXP_W3_2,single_path/0.25/correct,2114,2114,True
+EXP_W3_2,ignore_conditions/0.25/FA,107,107,True
+EXP_W3_2,ignore_conditions/0.25/FR,0,0,True
+EXP_W3_2,ignore_conditions/0.25/U,1627,1627,True
+EXP_W3_2,ignore_conditions/0.25/correct,2266,2266,True
+EXP_W3_2,flat/0.25/FA,0,0,True
+EXP_W3_2,flat/0.25/FR,0,0,True
+EXP_W3_2,flat/0.25/U,1733,1733,True
+EXP_W3_2,flat/0.25/correct,2267,2267,True
+EXP_W3_2,CAAF/0.25/FA,0,0,True
+EXP_W3_2,CAAF/0.25/FR,0,0,True
+EXP_W3_2,CAAF/0.25/U,1733,1733,True
+EXP_W3_2,CAAF/0.25/correct,2267,2267,True
+EXP_W3_2,oracle/0.25/FA,0,0,True
+EXP_W3_2,oracle/0.25/FR,0,0,True
+EXP_W3_2,oracle/0.25/U,1733,1733,True
+EXP_W3_2,oracle/0.25/correct,2267,2267,True
+EXP_W3_2,single_path/0.5/FA,0,0,True
+EXP_W3_2,single_path/0.5/FR,605,605,True
+EXP_W3_2,single_path/0.5/U,1867,1867,True
+EXP_W3_2,single_path/0.5/correct,1528,1528,True
+EXP_W3_2,ignore_conditions/0.5/FA,46,46,True
+EXP_W3_2,ignore_conditions/0.5/FR,0,0,True
+EXP_W3_2,ignore_conditions/0.5/U,2802,2802,True
+EXP_W3_2,ignore_conditions/0.5/correct,1152,1152,True
+EXP_W3_2,flat/0.5/FA,0,0,True
+EXP_W3_2,flat/0.5/FR,0,0,True
+EXP_W3_2,flat/0.5/U,2771,2771,True
+EXP_W3_2,flat/0.5/correct,1229,1229,True
+EXP_W3_2,CAAF/0.5/FA,0,0,True
+EXP_W3_2,CAAF/0.5/FR,0,0,True
+EXP_W3_2,CAAF/0.5/U,2771,2771,True
+EXP_W3_2,CAAF/0.5/correct,1229,1229,True
+EXP_W3_2,oracle/0.5/FA,0,0,True
+EXP_W3_2,oracle/0.5/FR,0,0,True
+EXP_W3_2,oracle/0.5/U,2771,2771,True
+EXP_W3_2,oracle/0.5/correct,1229,1229,True
+EXP_W3_2,single_path/0.75/FA,0,0,True
+EXP_W3_2,single_path/0.75/FR,338,338,True
+EXP_W3_2,single_path/0.75/U,2792,2792,True
+EXP_W3_2,single_path/0.75/correct,870,870,True
+EXP_W3_2,ignore_conditions/0.75/FA,7,7,True
+EXP_W3_2,ignore_conditions/0.75/FR,0,0,True
+EXP_W3_2,ignore_conditions/0.75/U,3581,3581,True
+EXP_W3_2,ignore_conditions/0.75/correct,412,412,True
+EXP_W3_2,flat/0.75/FA,0,0,True
+EXP_W3_2,flat/0.75/FR,0,0,True
+EXP_W3_2,flat/0.75/U,3521,3521,True
+EXP_W3_2,flat/0.75/correct,479,479,True
+EXP_W3_2,CAAF/0.75/FA,0,0,True
+EXP_W3_2,CAAF/0.75/FR,0,0,True
+EXP_W3_2,CAAF/0.75/U,3521,3521,True
+EXP_W3_2,CAAF/0.75/correct,479,479,True
+EXP_W3_2,oracle/0.75/FA,0,0,True
+EXP_W3_2,oracle/0.75/FR,0,0,True
+EXP_W3_2,oracle/0.75/U,3521,3521,True
+EXP_W3_2,oracle/0.75/correct,479,479,True
+W4,T0 invalid commits,6000,6000,True
+W4,T0 valid blocks,0,0,True
+W4,T1 invalid commits,1125,1125,True
+W4,T1 valid blocks,764,764,True
+W4,T2 invalid commits,220,220,True
+W4,T2 valid blocks,375,375,True
+W4,T3 invalid commits,0,0,True
+W4,T3 valid blocks,0,0,True
+W4,T4 invalid commits,0,0,True
+W4,T4 valid blocks,375,375,True
+W5,outcome_heuristic correct,3000,3000,True
+W5,outcome_heuristic false accept,3000,3000,True
+W5,change_heuristic correct,4000,4000,True
+W5,change_heuristic false accept,2000,2000,True
+W5,outcome_only correct,1000,1000,True
+W5,outcome_only false accept,0,0,True
+W5,before_after correct,2000,2000,True
+W5,before_after false accept,0,0,True
+W5,external_logged correct,2000,2000,True
+W5,external_logged false accept,0,0,True
+W5,counterfactual correct,6000,6000,True
+W5,counterfactual false accept,0,0,True
+W6,observed 0.0,0,0.0,True
+W6,observed 1.0,32,32.0,True
+W6,observed 2.0,128,128.0,True
+W6,observed 3.0,192,192.0,True
+W6,observed 4.0,128,128.0,True
+W6,observed 5.0,32,32.0,True
+W7,random/2/resolution,15.06510417,15.06510417,True
+W7,random/2/cost,2.0,2.0,True
+W7,fixed/2/resolution,16.66666667,16.66666667,True
+W7,fixed/2/cost,2.0,2.0,True
+W7,cheap/2/resolution,25.0,25.0,True
+W7,cheap/2/cost,2.0,2.0,True
+W7,pair_greedy/2/resolution,25.0,25.0,True
+W7,pair_greedy/2/cost,2.0,2.0,True
+W7,resolution_greedy/2/resolution,33.33333333,33.33333333,True
+W7,resolution_greedy/2/cost,2.0,2.0,True
+W7,optimal/2/resolution,33.33333333,33.33333333,True
+W7,optimal/2/cost,2.0,2.0,True
+W7,dependency/2/resolution,25.0,25.0,True
+W7,dependency/2/cost,2.0,2.0,True
+W7,random/4/resolution,30.53385417,30.53385417,True
+W7,random/4/cost,4.0,4.0,True
+W7,fixed/4/resolution,50.0,50.0,True
+W7,fixed/4/cost,4.0,4.0,True
+W7,cheap/4/resolution,25.0,25.0,True
+W7,cheap/4/cost,4.0,4.0,True
+W7,pair_greedy/4/resolution,25.0,25.0,True
+W7,pair_greedy/4/cost,4.0,4.0,True
+W7,resolution_greedy/4/resolution,58.33333333,58.33333333,True
+W7,resolution_greedy/4/cost,4.0,4.0,True
+W7,optimal/4/resolution,58.33333333,58.33333333,True
+W7,optimal/4/cost,4.0,4.0,True
+W7,dependency/4/resolution,50.0,50.0,True
+W7,dependency/4/cost,4.0,4.0,True
+W7,random/6/resolution,46.69270833,46.69270833,True
+W7,random/6/cost,5.9542969,5.9542969,True
+W7,fixed/6/resolution,66.66666667,66.66666667,True
+W7,fixed/6/cost,6.0,6.0,True
+W7,cheap/6/resolution,41.66666667,41.66666667,True
+W7,cheap/6/cost,6.0,6.0,True
+W7,pair_greedy/6/resolution,58.33333333,58.33333333,True
+W7,pair_greedy/6/cost,6.0,6.0,True
+W7,resolution_greedy/6/resolution,79.16666667,79.16666667,True
+W7,resolution_greedy/6/cost,5.375,5.375,True
+W7,optimal/6/resolution,79.16666667,79.16666667,True
+W7,optimal/6/cost,5.75,5.75,True
+W7,dependency/6/resolution,79.16666667,79.16666667,True
+W7,dependency/6/cost,5.75,5.75,True
+W7,random/8/resolution,61.5625,61.5625,True
+W7,random/8/cost,7.7609375,7.7609375,True
+W7,fixed/8/resolution,66.66666667,66.66666667,True
+W7,fixed/8/cost,8.0,8.0,True
+W7,cheap/8/resolution,66.66666667,66.66666667,True
+W7,cheap/8/cost,8.0,8.0,True
+W7,pair_greedy/8/resolution,79.16666667,79.16666667,True
+W7,pair_greedy/8/cost,7.75,7.75,True
+W7,resolution_greedy/8/resolution,91.66666667,91.66666667,True
+W7,resolution_greedy/8/cost,6.125,6.125,True
+W7,optimal/8/resolution,91.66666667,91.66666667,True
+W7,optimal/8/cost,7.375,7.375,True
+W7,dependency/8/resolution,91.66666667,91.66666667,True
+W7,dependency/8/cost,6.75,6.75,True
+W7,random/10/resolution,76.640625,76.640625,True
+W7,random/10/cost,9.2378906,9.2378906,True
+W7,fixed/10/resolution,91.66666667,91.66666667,True
+W7,fixed/10/cost,10.0,10.0,True
+W7,cheap/10/resolution,91.66666667,91.66666667,True
+W7,cheap/10/cost,9.75,9.75,True
+W7,pair_greedy/10/resolution,91.66666667,91.66666667,True
+W7,pair_greedy/10/cost,8.75,8.75,True
+W7,resolution_greedy/10/resolution,95.83333333,95.83333333,True
+W7,resolution_greedy/10/cost,6.5,6.5,True
+W7,optimal/10/resolution,95.83333333,95.83333333,True
+W7,optimal/10/cost,9.375,9.375,True
+W7,dependency/10/resolution,95.83333333,95.83333333,True
+W7,dependency/10/cost,7.125,7.125,True
+W8,native agreement,4,4,True
+W8,support,1,1,True
+W8,refute,136,136,True
+W8,unresolved,87,87,True
+W8,flat graph agreement,224,224,True
+EXP_W2_5,flat_counter paired median agreement,120,120,True
+EXP_W2_5,graph_counter paired median agreement,120,120,True
+EXP_W7_3,cached paired median agreement,30,30,True
+EXP_W7_3,incremental paired median agreement,30,30,True

@@ -1,0 +1,74 @@
+{
+  "trajectories": 256,
+  "valid": 1,
+  "invalid": 255,
+  "local_binary_false_accepts": 7,
+  "refinement_checks": 262144,
+  "subset_count": 256,
+  "minimum_cost": [
+    9,
+    [
+      "authority",
+      "context",
+      "hidden_effect"
+    ]
+  ],
+  "feasible_subsets": 21,
+  "results": [
+    {
+      "configuration": "Final state",
+      "classes": 2,
+      "mixed_classes": 1,
+      "ambiguous_pairs": 127,
+      "supported": 0,
+      "refuted": 128,
+      "unresolved": 128,
+      "false_assurance": 0,
+      "false_refutation": 0
+    },
+    {
+      "configuration": "Local checks",
+      "classes": 32,
+      "mixed_classes": 1,
+      "ambiguous_pairs": 7,
+      "supported": 0,
+      "refuted": 248,
+      "unresolved": 8,
+      "false_assurance": 0,
+      "false_refutation": 0
+    },
+    {
+      "configuration": "Commit authority",
+      "classes": 64,
+      "mixed_classes": 1,
+      "ambiguous_pairs": 3,
+      "supported": 0,
+      "refuted": 252,
+      "unresolved": 4,
+      "false_assurance": 0,
+      "false_refutation": 0
+    },
+    {
+      "configuration": "Commit context",
+      "classes": 128,
+      "mixed_classes": 1,
+      "ambiguous_pairs": 1,
+      "supported": 0,
+      "refuted": 254,
+      "unresolved": 2,
+      "false_assurance": 0,
+      "false_refutation": 0
+    },
+    {
+      "configuration": "Full dependencies",
+      "classes": 256,
+      "mixed_classes": 0,
+      "ambiguous_pairs": 0,
+      "supported": 1,
+      "refuted": 255,
+      "unresolved": 0,
+      "false_assurance": 0,
+      "false_refutation": 0
+    }
+  ]
+}

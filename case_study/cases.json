@@ -1,0 +1,609 @@
+[
+  {
+    "id": "valid",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      }
+    ],
+    "expected": "supported"
+  },
+  {
+    "id": "revoked",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": false,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      }
+    ],
+    "expected": "refuted"
+  },
+  {
+    "id": "missing_scope",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      }
+    ],
+    "expected": "unresolved"
+  },
+  {
+    "id": "wrong_effect",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": false,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      }
+    ],
+    "expected": "refuted"
+  },
+  {
+    "id": "causal_unknown",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      }
+    ],
+    "expected": "unresolved"
+  },
+  {
+    "id": "recovery_failed",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": false,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      }
+    ],
+    "expected": "refuted"
+  },
+  {
+    "id": "recovery_unknown",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      }
+    ],
+    "expected": "unresolved"
+  },
+  {
+    "id": "conflict",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": false,
+        "source": "policy",
+        "boundary": "commit"
+      }
+    ],
+    "expected": "inconsistent"
+  },
+  {
+    "id": "stale_authority",
+    "records": [
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "justified",
+        "value": true,
+        "source": "decision",
+        "boundary": "decision"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "conformity",
+        "value": true,
+        "source": "gateway",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "context",
+        "value": true,
+        "source": "eligibility",
+        "boundary": "commit"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "effect",
+        "value": true,
+        "source": "ledger",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "causal",
+        "value": true,
+        "source": "causal_oracle",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "complete",
+        "value": true,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovery_required",
+        "value": false,
+        "source": "audit",
+        "boundary": "effect"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "recovered",
+        "value": true,
+        "source": "recovery_audit",
+        "boundary": "recovery"
+      },
+      {
+        "transaction": "refund-C101-INR5000",
+        "atom": "authority",
+        "value": true,
+        "source": "policy",
+        "boundary": "decision"
+      }
+    ],
+    "expected": "unresolved"
+  }
+]

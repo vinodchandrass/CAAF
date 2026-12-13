@@ -1,0 +1,2 @@
+# Literature evidence
+WoS: 1,570 unique records; 27 supplementary candidates. Pilot: 111 dual-screened, 104 agreements; remaining 1,459 single-screened. Provisional routing: 960 advanced, 610 excluded. These are not full-text eligibility counts. Independent comparative coding remains incomplete. Exact Q7–Q9 expressions are not confirmed. Source-level registers and appraisal excerpts are withheld from this public-release candidate pending redistribution review.

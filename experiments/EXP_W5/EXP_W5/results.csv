@@ -1,0 +1,7 @@
+method,n,correct,false_accept,false_reject,unresolved
+outcome_heuristic,6000,3000,3000,0,0
+change_heuristic,6000,4000,2000,0,0
+outcome_only,6000,1000,0,0,5000
+before_after,6000,2000,0,0,4000
+external_logged,6000,2000,0,0,4000
+counterfactual,6000,6000,0,0,0

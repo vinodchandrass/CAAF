@@ -1,0 +1,9 @@
+policy,verdict,0
+one_fault,refuted,2
+one_fault,supported,2
+one_fault,unresolved,14
+shared_fault,unresolved,18
+trust_all,inconsistent,4
+trust_all,refuted,6
+trust_all,supported,6
+trust_all,unresolved,2

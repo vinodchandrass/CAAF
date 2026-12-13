@@ -1,0 +1,12 @@
+{
+  "cases": 224,
+  "verdicts": {
+    "unresolved": 87,
+    "support": 1,
+    "refute": 136
+  },
+  "disagreements": 0,
+  "truth_disagreements": 0,
+  "archive_sha256": "33025cfd2a9ce79a8c1550955c5fe1cd4d46f336f22ba5b7407402c4003b351a",
+  "masks_sha256": "feae6e7e1fec8456de0725d8142bb1c8931f894ac9c3e0962f69e5d02f5f5e4e"
+}

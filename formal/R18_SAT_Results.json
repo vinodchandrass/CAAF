@@ -1,0 +1,38 @@
+[
+  {
+    "model": "conjunction",
+    "variables": 8,
+    "checks": 6562,
+    "disagreements": 0,
+    "verdict_counts": {
+      "supported": 1,
+      "refuted": 6305,
+      "unresolved": 255,
+      "inconsistent": 1
+    }
+  },
+  {
+    "model": "alternative_authority",
+    "variables": 7,
+    "checks": 2188,
+    "disagreements": 0,
+    "verdict_counts": {
+      "supported": 53,
+      "refuted": 1451,
+      "unresolved": 683,
+      "inconsistent": 1
+    }
+  },
+  {
+    "model": "recovery",
+    "variables": 5,
+    "checks": 244,
+    "disagreements": 0,
+    "verdict_counts": {
+      "supported": 15,
+      "refuted": 147,
+      "unresolved": 81,
+      "inconsistent": 1
+    }
+  }
+]

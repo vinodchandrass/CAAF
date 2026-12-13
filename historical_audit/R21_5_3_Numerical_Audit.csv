@@ -1,0 +1,18 @@
+check,actual,expected,status
+Refund false accept counts,"[77, 77, 39, 0, 0]","[77, 77, 39, 0, 0]",PASS
+Refund valid / invalid,"[111, 89]","[111, 89]",PASS
+Refund false rejects,0,0,PASS
+Timing sums ms,"[650.838, 79.482, 62.792, 23.101]","[650.838, 79.482, 62.792, 23.101]",PASS
+W10 rows,240,240,PASS
+W10 verdict matches,240,240,PASS
+W10 median endpoints,"[0.049, 30.992]","[0.049, 30.992]",PASS
+W10 supported 256 median,100.403,100.403,PASS
+W11 incorrect definite,"[2, 0, 6]","[2, 0, 6]",PASS
+W11 shared fault unresolved,18,18,PASS
+W12 rows,144000,144000,PASS
+W12 summary all cells,True,True,PASS
+SAT archived check count,8994,8994,PASS
+SAT archived disagreements,0,0,PASS
+Previous manifest SHA256 matches,22,22,PASS
+Previous ZIP CRC,None,None,PASS
+Historical audit recorded passes,238,238,PASS

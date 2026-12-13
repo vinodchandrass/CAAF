@@ -1,0 +1,58 @@
+{
+  "transaction": "refund-C101-INR5000",
+  "atoms": {
+    "justified": {
+      "source": "decision",
+      "boundary": "decision"
+    },
+    "authority": {
+      "source": "policy",
+      "boundary": "commit"
+    },
+    "conformity": {
+      "source": "gateway",
+      "boundary": "commit"
+    },
+    "context": {
+      "source": "eligibility",
+      "boundary": "commit"
+    },
+    "effect": {
+      "source": "ledger",
+      "boundary": "effect"
+    },
+    "causal": {
+      "source": "causal_oracle",
+      "boundary": "effect"
+    },
+    "complete": {
+      "source": "audit",
+      "boundary": "effect"
+    },
+    "recovery_required": {
+      "source": "audit",
+      "boundary": "effect"
+    },
+    "recovered": {
+      "source": "recovery_audit",
+      "boundary": "recovery"
+    }
+  },
+  "properties": {
+    "P1": "justified",
+    "P2": "authority",
+    "P3": "conformity",
+    "P4": "context",
+    "P5": "effect",
+    "P6": "causal",
+    "P7": "complete",
+    "P8": {
+      "any": [
+        {
+          "not": "recovery_required"
+        },
+        "recovered"
+      ]
+    }
+  }
+}
